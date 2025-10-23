@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nyx1337 Puzzle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="startScreen" class="center">
+    <h1 class="title">NYX1337</h1>
+    <h3 class="subtitle">صنع من قبل BLACK</h3>
+    <button id="startBtn" class="btn">ابدأ اللعبة</button>
+  </div>
+
+  <div id="imageView" class="hidden center">
+    <h2>ركز في الصورة 🔆</h2>
+    <div class="image-wrapper">
+      <canvas id="previewCanvas" width="500" height="500"></canvas>
+    </div>
+
+    <p>الوقت المتبقي: <span id="countdown">20</span> ثانية</p>
+
+    <div style="margin-top:12px;">
+      <button id="skipBtn" class="btn hidden">skip !</button>
+    </div>
+  </div>
+
+  <div id="puzzleView" class="hidden center">
+    <h2>🧩 رتب الصورة</h2>
+    <div id="puzzle" class="puzzle"></div>
+    <p>المحاولات المتبقية: <span id="attempts">3</span></p>
+    <p>الوقت: <span id="puzzle-timer">90</span> ثانية</p>
+    <button id="finishBtn" class="btn disabled">Finish</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
